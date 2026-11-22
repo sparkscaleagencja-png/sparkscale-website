@@ -36,6 +36,8 @@ KRS 0001163806, NIP 7792586001, REGON 541286233. Kontakt: sparkscale.agencja@gma
 ```
 index.html                  # główna strona (self-contained)
 polityka-prywatnosci.html   # polityka prywatności (dane firmy wpisane)
+publisher-privacy.html      # polityka prywatności aplikacji Spark Scale Publisher (EN+PL) — link w aplikacji TikTok/Google (2026-11-22)
+publisher-terms.html        # regulamin aplikacji Spark Scale Publisher (EN+PL)
 dziekujemy.html             # strona po wysłaniu formularza
 og-image.png                # obrazek podglądu linku (1200x630)
 demo/                       # dema realizacji (podpięte w sekcji "Realizacje")
