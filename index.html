@@ -14,13 +14,122 @@
 .r-dzwiek.on .krzyz{opacity:0}
 @media(max-width:900px){.r-grid{grid-template-columns:1fr}.r-copy{order:-1}.r-phone{max-width:340px}}
 </style><script defer src="/_s/s.js"></script>
+<style id="soc-css">/* ===== SOCIAL MEDIA (realizacje) ===== */
+
+
+.ss-social{position:relative}
+.ss-social .ss-head{margin-bottom:44px}
+.ss-social .soc-o{color:var(--o)}/* liczby */
+
+.ss-social .soc-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:56px}
+.ss-social .soc-stat{position:relative;padding:22px 22px 20px;border:1px solid var(--bd);border-radius:18px;background:linear-gradient(180deg,#111115,#0c0c0f);overflow:hidden}
+.ss-social .soc-stat::after{content:'';position:absolute;left:22px;bottom:0;height:2px;width:calc(100% - 44px);background:linear-gradient(90deg,var(--o),rgba(255,137,0,0));transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.7,.2,1) .2s}
+.ss-social .soc-stat.in::after{transform:scaleX(1)}
+.ss-social .soc-num{display:block;font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,3.2vw,44px);letter-spacing:-1.2px;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.ss-social .soc-num em{font-style:normal;color:var(--o)}
+.ss-social .soc-stat p{margin-top:10px;font-size:14.5px;line-height:1.45;color:var(--mut2)}/* taśma z treściami */
+
+.ss-social .soc-reels{position:relative;margin:0 -48px 64px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.ss-social .soc-track{display:flex;gap:18px;width:max-content;padding:18px 0 26px;animation:socScroll 70s linear infinite}
+.ss-social .soc-reels.off .soc-track,.ss-social .soc-reels:hover .soc-track{animation-play-state:paused}
+@keyframes socScroll{to{transform:translateX(calc(-50% - 9px))}}
+.ss-social .soc-item{position:relative;flex:none;height:360px;border-radius:20px;overflow:hidden;background:#141418;border:1px solid #232329;
+  box-shadow:0 18px 40px rgba(0,0,0,.45);transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+.ss-social .soc-item:nth-child(odd){transform:translateY(10px)}
+.ss-social .soc-item:hover{transform:translateY(-6px) scale(1.02);border-color:rgba(255,137,0,.55);box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,137,0,.25)}
+.ss-social .soc-item.v{width:270px}
+.ss-social .soc-item.sq{width:360px}
+.ss-social .soc-item img{display:block;width:100%;height:100%;object-fit:cover;animation:socKb 16s ease-in-out infinite alternate}
+.ss-social .soc-item:nth-child(3n) img{animation-delay:-6s}
+.ss-social .soc-item:nth-child(3n+1) img{animation-delay:-11s}
+@keyframes socKb{from{transform:scale(1)}
+to{transform:scale(1.07)}}
+.ss-social .soc-cap{position:absolute;left:0;right:0;bottom:0;padding:54px 16px 16px;background:linear-gradient(180deg,rgba(10,10,11,0),rgba(10,10,11,.92) 62%)}
+.ss-social .soc-cap b{display:block;font-family:'Space Grotesk';font-weight:700;font-size:17px;line-height:1.15;color:#fff}
+.ss-social .soc-cap small{display:block;margin-top:5px;font-size:12.5px;color:var(--mut2)}
+.ss-social .soc-chip{position:absolute;top:12px;left:12px;z-index:1;font-family:'Space Grotesk';font-weight:600;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;
+  padding:5px 10px;border-radius:999px;background:rgba(10,10,11,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12);color:#fff}
+.ss-social .soc-chip.biz{background:var(--o);border-color:var(--o);color:#0A0A0B}
+.ss-social .soc-cap .soc-chip{position:static;display:inline-block;margin-bottom:9px}/* case studies */
+
+.ss-social .soc-cases-h{font-family:'Space Grotesk';font-weight:700;font-size:clamp(22px,2.2vw,30px);letter-spacing:-.6px;margin-bottom:22px}
+.ss-social .soc-cases{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:72px}
+.ss-social .soc-case{--mx:50%;--my:0%;position:relative;display:flex;flex-direction:column;padding:26px 24px 24px;border:1px solid var(--bd);border-radius:20px;overflow:hidden;
+  background:radial-gradient(420px circle at var(--mx) var(--my),rgba(255,137,0,.10),transparent 60%),linear-gradient(180deg,#111115,#0c0c0f);transition:border-color .3s,transform .3s}
+.ss-social .soc-case:hover{border-color:rgba(255,137,0,.4);transform:translateY(-4px)}
+.ss-social .soc-case-top{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.ss-social .soc-ava{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,137,0,.6);flex:none}
+.ss-social .soc-ava.txt{display:grid;place-items:center;background:#1a1a1f;font-family:'Space Grotesk';font-weight:700;font-size:15px;color:var(--o)}
+.ss-social .soc-tag{display:block;font-family:'Space Grotesk';font-weight:600;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--o2)}
+.ss-social .soc-case h3{font-family:'Space Grotesk';font-weight:700;font-size:22px;letter-spacing:-.4px;line-height:1.1;margin-top:3px}
+.ss-social .soc-case>p{font-size:15px;line-height:1.55;color:var(--mut2)}
+.ss-social .soc-kpis{display:grid;gap:10px;margin:20px 0 18px}
+.ss-social .soc-kpi{display:flex;align-items:baseline;gap:12px;padding:12px 14px;border-radius:12px;background:#0a0a0c;border:1px solid #1d1d22}
+.ss-social .soc-kpi b{flex:none;min-width:92px;font-family:'Space Grotesk';font-weight:700;font-size:22px;letter-spacing:-.5px;color:#fff;font-variant-numeric:tabular-nums}
+.ss-social .soc-kpi span{font-size:13.5px;line-height:1.35;color:var(--mut2)}
+.ss-social .soc-list{list-style:none;display:grid;gap:10px;margin:20px 0 18px}
+.ss-social .soc-list li{position:relative;padding:11px 14px 11px 40px;border-radius:12px;background:#0a0a0c;border:1px solid #1d1d22;font-size:14.5px;line-height:1.35;color:#E6E6E3}
+.ss-social .soc-list li::before{content:'';position:absolute;left:14px;top:50%;width:14px;height:14px;margin-top:-7px;
+  background:var(--o);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0 L58 42 L100 50 L58 58 L50 100 L42 58 L0 50 L42 42 Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0 L58 42 L100 50 L58 58 L50 100 L42 58 L0 50 L42 42 Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.ss-social .soc-note{font-size:13.5px;line-height:1.5;color:var(--mut);margin-bottom:18px}
+.ss-social .soc-note b{color:#E6E6E3;font-weight:600}
+.ss-social .soc-more{margin-top:auto;font-family:'Space Grotesk';font-weight:600;font-size:15px;color:var(--o);display:inline-flex;gap:6px;align-items:center}
+.ss-social .soc-more i{font-style:normal;transition:transform .25s}
+.ss-social .soc-case:hover .soc-more i{transform:translateX(4px)}/* proces */
+
+.ss-social .soc-flow-h{font-family:'Space Grotesk';font-weight:700;font-size:clamp(22px,2.2vw,30px);letter-spacing:-.6px;margin-bottom:30px}
+.ss-social .soc-flow{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-bottom:64px}
+.ss-social .soc-flow::before{content:'';position:absolute;left:24px;right:calc((100% - 72px)/5 - 24px);top:23px;height:2px;background:#1f1f25}
+.ss-social .soc-flow::after{content:'';position:absolute;left:24px;right:calc((100% - 72px)/5 - 24px);top:23px;height:2px;background:linear-gradient(90deg,var(--o),var(--o2));transform:scaleX(0);transform-origin:left;transition:transform 2.2s cubic-bezier(.4,.1,.2,1) .3s}
+.ss-social .soc-flow.in::after{transform:scaleX(1)}
+.ss-social .soc-step{position:relative;z-index:1;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s;transition-delay:calc(.35s + var(--i)*.4s)}
+.ss-social .soc-flow.in .soc-step{opacity:1;transform:none}
+.ss-social .soc-dot{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#0A0A0B;border:2px solid #2a2a31;margin-bottom:16px;transition:border-color .4s,box-shadow .4s;transition-delay:calc(.35s + var(--i)*.4s)}
+.ss-social .soc-dot svg{width:20px;height:20px;fill:none;stroke:var(--o);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ss-social .soc-flow.in .soc-dot{border-color:var(--o);box-shadow:0 0 0 6px rgba(255,137,0,.08),0 0 24px rgba(255,137,0,.25)}
+.ss-social .soc-step h4{font-family:'Space Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+.ss-social .soc-step p{font-size:14px;line-height:1.5;color:var(--mut2)}/* CTA */
+
+.ss-social .soc-cta{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px 32px;border-radius:22px;border:1px solid rgba(255,137,0,.3);
+  background:radial-gradient(600px circle at 0% 0%,rgba(255,137,0,.16),transparent 60%),#0f0f12}
+.ss-social .soc-cta h3{font-family:'Space Grotesk';font-weight:700;font-size:clamp(20px,2vw,27px);letter-spacing:-.5px;line-height:1.15}
+.ss-social .soc-cta p{margin-top:6px;color:var(--mut2);font-size:15px}
+.ss-social .soc-cta-btns{display:flex;align-items:center;gap:20px;flex:none}
+.ss-social .soc-ghost{font-family:'Space Grotesk';font-weight:600;font-size:15px;color:#fff;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:2px;transition:color .2s,border-color .2s}
+.ss-social .soc-ghost:hover{color:var(--o);border-color:var(--o)}
+.ss-social .soc-src{margin-top:18px;font-size:12.5px;line-height:1.5;color:#6c6c69}
+@media(max-width:1020px){.ss-social .soc-stats{grid-template-columns:repeat(2,1fr)}
+.ss-social .soc-cases{grid-template-columns:1fr}
+.ss-social .soc-flow{grid-template-columns:1fr;gap:0}
+.ss-social .soc-flow::before,.ss-social .soc-flow::after{left:23px;right:auto;top:24px;bottom:24px;width:2px;height:auto}
+.ss-social .soc-flow::after{transform:scaleY(0);transform-origin:top}
+.ss-social .soc-flow.in::after{transform:scaleY(1)}
+.ss-social .soc-step{display:grid;grid-template-columns:48px 1fr;column-gap:18px;padding-bottom:22px}
+.ss-social .soc-dot{grid-row:span 2;margin:0}
+.ss-social .soc-cta{flex-direction:column;align-items:flex-start}}
+@media(max-width:720px){.ss-social .soc-reels{margin:0 -22px 52px}
+.ss-social .soc-item{height:280px}
+.ss-social .soc-item.v{width:210px}
+.ss-social .soc-item.sq{width:280px}
+.ss-social .soc-stats{gap:12px}
+.ss-social .soc-stat{padding:18px 16px}
+.ss-social .soc-stat p{font-size:13.5px}
+.ss-social .soc-cta{padding:24px 22px}
+.ss-social .soc-cta-btns{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.ss-social .soc-track{animation:none}
+.ss-social .soc-reels{overflow-x:auto}
+.ss-social .soc-item img{animation:none}
+.ss-social .soc-flow::after,.ss-social .soc-stat::after{transition:none}
+.ss-social .soc-step,.ss-social .soc-dot{transition:none}}
+</style>
 </head><body><h2 class="sr-only">Makieta strony SparkScale: sekcja hero, manifest z animacją na scroll, pięć filarów, proces, realizacje i kontakt. Ciemny motyw z pomarańczowym akcentem.</h2>
 <div class="ss" id="ssRoot">
 
   <!-- STICKY MINI HEADER -->
   <header class="ss-mini" id="ssMini">
     <a class="ss-brand" href="#top" onclick="location.reload();return false;" aria-label="SparkScale - odśwież stronę"><img class="ss-logo" width="103" height="30" src="img/logo.webp" alt="sparkscale"></a>
-    <div class="snw"><button class="sn-burger" type="button" aria-expanded="false" aria-label="Menu"><b></b>Menu</button><nav class="sn" aria-label="Główne menu"><div class="sn-dd"><a class="sn-top" href="#filary">Systemy i produkty <i></i></a><div class="sn-menu"><div class="sn-box"><a href="#filary">Scalowalny system wzrostu<small>Marka, AI, aplikacje, strony, SEO</small></a><a href="dla-biznesu.html">Systemy dla firm<small>Jak budujemy system firmy krok po kroku</small></a><a href="#sysDemo">Automatyzacje AI<small>Ręczna robota zamieniona w system</small></a><a href="siec.html">Nasz własny system<small>Narzędzia i agenci, na których sami pracujemy</small></a></div></div></div><a href="#proces">Proces</a><a href="#realizacje">Realizacje</a><a href="dla-influencera.html">Rynek Influencerów</a><a href="#o-nas">O nas</a><a href="#faq">FAQ</a><a class="sn-cta" href="#kontakt">Kontakt</a></nav></div>
+    <div class="snw"><button class="sn-burger" type="button" aria-expanded="false" aria-label="Menu"><b></b>Menu</button><nav class="sn" aria-label="Główne menu"><div class="sn-dd"><a class="sn-top" href="#filary">Systemy i produkty <i></i></a><div class="sn-menu"><div class="sn-box"><a href="#filary">Scalowalny system wzrostu<small>Marka, AI, aplikacje, strony, SEO</small></a><a href="dla-biznesu.html">Systemy dla firm<small>Jak budujemy system firmy krok po kroku</small></a><a href="#sysDemo">Automatyzacje AI<small>Ręczna robota zamieniona w system</small></a><a href="siec.html">Nasz własny system<small>Narzędzia i agenci, na których sami pracujemy</small></a></div></div></div><a href="#proces">Proces</a><a href="#realizacje">Realizacje</a><a href="#social">Social media</a><a href="dla-influencera.html">Rynek Influencerów</a><a href="#o-nas">O nas</a><a href="#faq">FAQ</a><a class="sn-cta" href="#kontakt">Kontakt</a></nav></div>
     <div class="ss-right"><a class="ss-sn" href="https://164.132.243.94:8444/login" aria-label="Zaloguj się do sieci SecuroServ" title="Panel Spark Scale — logowanie do sieci SecuroServ"><svg viewBox="0 0 180 150" aria-hidden="true"><polygon points="90,6 4,146 90,146" fill="#c8282e"/><polygon points="90,6 176,146 90,146" fill="#9a1c21"/><path d="M30 92Q90 36 150 92Q90 148 30 92Z" fill="#fff"/><circle cx="90" cy="92" r="23" fill="#c8282e"/></svg><span class="dl">Zaloguj się do sieci SecuroServ</span><span class="kr">SecuroServ</span></a><a class="ss-cta ss-cta-sm" href="#kontakt">Porozmawiajmy</a></div>
   </header>
 
@@ -31,7 +140,7 @@
     <div class="ss-fx" id="ssFx" aria-hidden="true"><svg class="ss-lines ss-far" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice"><g transform="translate(170 300) scale(3.1) translate(-101 -128)"><g class="fl" style="--f:12.3s;--fd:-2.4s"><polygon class="ln" pathLength="1" style="--d:0.72s" points="46,66 101,35 101,69 46,100"/><polygon class="ln" pathLength="1" style="--d:0.90s" points="46,188 101,157 101,191 46,222"/><polygon class="ln" pathLength="1" style="--d:1.48s" points="101,66 156,35 156,69 101,100"/><polygon class="ln" pathLength="1" style="--d:0.75s" points="101,188 156,157 156,191 101,222"/><polygon class="ln" pathLength="1" style="--d:0.81s" points="101,90 68,110 101,130"/><polygon class="ln" pathLength="1" style="--d:0.94s" points="101,126 134,146 101,166"/><polygon class="ln" pathLength="1" style="--d:0.30s" points="46,125 46,161 77,143"/><polygon class="ln" pathLength="1" style="--d:0.82s" points="156,131 156,95 125,113"/><polygon class="pl" pathLength="1" style="--p:5.67s;--pd:8.2s" points="46,66 101,35 101,69 46,100"/><polygon class="pl" pathLength="1" style="--p:0.85s;--pd:6.2s" points="46,188 101,157 101,191 46,222"/><polygon class="pl" pathLength="1" style="--p:0.82s;--pd:8.2s" points="101,66 156,35 156,69 101,100"/><polygon class="pl" pathLength="1" style="--p:6.24s;--pd:5.2s" points="101,188 156,157 156,191 101,222"/><polygon class="pl" pathLength="1" style="--p:8.84s;--pd:8.9s" points="101,90 68,110 101,130"/><polygon class="pl" pathLength="1" style="--p:5.89s;--pd:7.5s" points="101,126 134,146 101,166"/><polygon class="pl" pathLength="1" style="--p:1.42s;--pd:5.1s" points="46,125 46,161 77,143"/><polygon class="pl" pathLength="1" style="--p:4.76s;--pd:5.2s" points="156,131 156,95 125,113"/></g></g><g transform="translate(330 640) scale(2.3) translate(-101 -128)"><g class="fl" style="--f:11.0s;--fd:-2.1s"><polygon class="ln" pathLength="1" style="--d:0.05s" points="46,66 101,35 101,69 46,100"/><polygon class="ln" pathLength="1" style="--d:0.74s" points="46,188 101,157 101,191 46,222"/><polygon class="ln" pathLength="1" style="--d:0.70s" points="101,66 156,35 156,69 101,100"/><polygon class="ln" pathLength="1" style="--d:1.35s" points="101,188 156,157 156,191 101,222"/><polygon class="ln" pathLength="1" style="--d:0.83s" points="101,90 68,110 101,130"/><polygon class="ln" pathLength="1" style="--d:1.02s" points="101,126 134,146 101,166"/><polygon class="ln" pathLength="1" style="--d:0.80s" points="46,125 46,161 77,143"/><polygon class="ln" pathLength="1" style="--d:1.06s" points="156,131 156,95 125,113"/><polygon class="pl" pathLength="1" style="--p:4.12s;--pd:6.1s" points="46,66 101,35 101,69 46,100"/><polygon class="pl" pathLength="1" style="--p:8.98s;--pd:9.0s" points="46,188 101,157 101,191 46,222"/><polygon class="pl" pathLength="1" style="--p:7.56s;--pd:7.8s" points="101,66 156,35 156,69 101,100"/><polygon class="pl" pathLength="1" style="--p:2.84s;--pd:5.9s" points="101,188 156,157 156,191 101,222"/><polygon class="pl" pathLength="1" style="--p:2.60s;--pd:5.3s" points="101,90 68,110 101,130"/><polygon class="pl" pathLength="1" style="--p:6.90s;--pd:6.6s" points="101,126 134,146 101,166"/><polygon class="pl" pathLength="1" style="--p:7.62s;--pd:6.5s" points="46,125 46,161 77,143"/><polygon class="pl" pathLength="1" style="--p:8.62s;--pd:8.4s" points="156,131 156,95 125,113"/></g></g><g transform="translate(760 210) scale(2.1) translate(-101 -128)"><g class="fl" style="--f:11.8s;--fd:-4.2s"><polygon class="ln" pathLength="1" style="--d:1.46s" points="46,66 101,35 101,69 46,100"/><polygon class="ln" pathLength="1" style="--d:0.75s" points="46,188 101,157 101,191 46,222"/><polygon class="ln" pathLength="1" style="--d:1.57s" points="101,66 156,35 156,69 101,100"/><polygon class="ln" pathLength="1" style="--d:0.64s" points="101,188 156,157 156,191 101,222"/><polygon class="ln" pathLength="1" style="--d:0.12s" points="101,90 68,110 101,130"/><polygon class="ln" pathLength="1" style="--d:1.01s" points="101,126 134,146 101,166"/><polygon class="ln" pathLength="1" style="--d:1.25s" points="46,125 46,161 77,143"/><polygon class="ln" pathLength="1" style="--d:0.43s" points="156,131 156,95 125,113"/><polygon class="pl" pathLength="1" style="--p:0.78s;--pd:6.3s" points="46,66 101,35 101,69 46,100"/><polygon class="pl" pathLength="1" style="--p:8.68s;--pd:8.0s" points="46,188 101,157 101,191 46,222"/><polygon class="pl" pathLength="1" style="--p:1.06s;--pd:6.0s" points="101,66 156,35 156,69 101,100"/><polygon class="pl" pathLength="1" style="--p:0.91s;--pd:5.2s" points="101,188 156,157 156,191 101,222"/><polygon class="pl" pathLength="1" style="--p:7.17s;--pd:5.7s" points="101,90 68,110 101,130"/><polygon class="pl" pathLength="1" style="--p:5.03s;--pd:6.8s" points="101,126 134,146 101,166"/><polygon class="pl" pathLength="1" style="--p:1.72s;--pd:7.9s" points="46,125 46,161 77,143"/><polygon class="pl" pathLength="1" style="--p:1.18s;--pd:7.6s" points="156,131 156,95 125,113"/></g></g><g transform="translate(1150 280) scale(1.5) translate(-101 -128)"><g class="fl" style="--f:17.7s;--fd:-4.8s"><polygon class="ln" pathLength="1" style="--d:0.34s" points="46,66 101,35 101,69 46,100"/><polygon class="ln" pathLength="1" style="--d:0.43s" points="46,188 101,157 101,191 46,222"/><polygon class="ln" pathLength="1" style="--d:1.55s" points="101,66 156,35 156,69 101,100"/><polygon class="ln" pathLength="1" style="--d:1.29s" points="101,188 156,157 156,191 101,222"/><polygon class="ln" pathLength="1" style="--d:0.49s" points="101,90 68,110 101,130"/><polygon class="ln" pathLength="1" style="--d:1.42s" points="101,126 134,146 101,166"/><polygon class="ln" pathLength="1" style="--d:0.34s" points="46,125 46,161 77,143"/><polygon class="ln" pathLength="1" style="--d:0.63s" points="156,131 156,95 125,113"/><polygon class="pl" pathLength="1" style="--p:7.69s;--pd:7.6s" points="46,66 101,35 101,69 46,100"/><polygon class="pl" pathLength="1" style="--p:0.90s;--pd:9.0s" points="46,188 101,157 101,191 46,222"/><polygon class="pl" pathLength="1" style="--p:1.92s;--pd:6.0s" points="101,66 156,35 156,69 101,100"/><polygon class="pl" pathLength="1" style="--p:6.95s;--pd:6.3s" points="101,188 156,157 156,191 101,222"/><polygon class="pl" pathLength="1" style="--p:2.67s;--pd:5.3s" points="101,90 68,110 101,130"/><polygon class="pl" pathLength="1" style="--p:0.81s;--pd:7.3s" points="101,126 134,146 101,166"/><polygon class="pl" pathLength="1" style="--p:2.19s;--pd:7.4s" points="46,125 46,161 77,143"/><polygon class="pl" pathLength="1" style="--p:3.35s;--pd:6.8s" points="156,131 156,95 125,113"/></g></g><g transform="translate(1790 640) scale(1.7) translate(-101 -128)"><g class="fl" style="--f:12.2s;--fd:-7.2s"><polygon class="ln" pathLength="1" style="--d:0.92s" points="46,66 101,35 101,69 46,100"/><polygon class="ln" pathLength="1" style="--d:1.39s" points="46,188 101,157 101,191 46,222"/><polygon class="ln" pathLength="1" style="--d:0.29s" points="101,66 156,35 156,69 101,100"/><polygon class="ln" pathLength="1" style="--d:0.25s" points="101,188 156,157 156,191 101,222"/><polygon class="ln" pathLength="1" style="--d:1.45s" points="101,90 68,110 101,130"/><polygon class="ln" pathLength="1" style="--d:1.31s" points="101,126 134,146 101,166"/><polygon class="ln" pathLength="1" style="--d:0.40s" points="46,125 46,161 77,143"/><polygon class="ln" pathLength="1" style="--d:0.30s" points="156,131 156,95 125,113"/><polygon class="pl" pathLength="1" style="--p:6.65s;--pd:8.8s" points="46,66 101,35 101,69 46,100"/><polygon class="pl" pathLength="1" style="--p:1.77s;--pd:8.8s" points="46,188 101,157 101,191 46,222"/><polygon class="pl" pathLength="1" style="--p:7.94s;--pd:7.4s" points="101,66 156,35 156,69 101,100"/><polygon class="pl" pathLength="1" style="--p:3.79s;--pd:5.4s" points="101,188 156,157 156,191 101,222"/><polygon class="pl" pathLength="1" style="--p:0.35s;--pd:8.9s" points="101,90 68,110 101,130"/><polygon class="pl" pathLength="1" style="--p:2.15s;--pd:7.8s" points="101,126 134,146 101,166"/><polygon class="pl" pathLength="1" style="--p:2.31s;--pd:8.3s" points="46,125 46,161 77,143"/><polygon class="pl" pathLength="1" style="--p:5.37s;--pd:6.2s" points="156,131 156,95 125,113"/></g></g><g transform="translate(1500 930) scale(1.3) translate(-101 -128)"><g class="fl" style="--f:11.1s;--fd:-9.1s"><polygon class="ln" pathLength="1" style="--d:0.11s" points="46,66 101,35 101,69 46,100"/><polygon class="ln" pathLength="1" style="--d:0.37s" points="46,188 101,157 101,191 46,222"/><polygon class="ln" pathLength="1" style="--d:0.89s" points="101,66 156,35 156,69 101,100"/><polygon class="ln" pathLength="1" style="--d:1.36s" points="101,188 156,157 156,191 101,222"/><polygon class="ln" pathLength="1" style="--d:0.98s" points="101,90 68,110 101,130"/><polygon class="ln" pathLength="1" style="--d:0.45s" points="101,126 134,146 101,166"/><polygon class="ln" pathLength="1" style="--d:1.47s" points="46,125 46,161 77,143"/><polygon class="ln" pathLength="1" style="--d:0.33s" points="156,131 156,95 125,113"/><polygon class="pl" pathLength="1" style="--p:0.15s;--pd:6.1s" points="46,66 101,35 101,69 46,100"/><polygon class="pl" pathLength="1" style="--p:4.01s;--pd:5.2s" points="46,188 101,157 101,191 46,222"/><polygon class="pl" pathLength="1" style="--p:1.59s;--pd:6.5s" points="101,66 156,35 156,69 101,100"/><polygon class="pl" pathLength="1" style="--p:5.15s;--pd:5.5s" points="101,188 156,157 156,191 101,222"/><polygon class="pl" pathLength="1" style="--p:3.26s;--pd:8.6s" points="101,90 68,110 101,130"/><polygon class="pl" pathLength="1" style="--p:8.82s;--pd:7.6s" points="101,126 134,146 101,166"/><polygon class="pl" pathLength="1" style="--p:6.22s;--pd:7.3s" points="46,125 46,161 77,143"/><polygon class="pl" pathLength="1" style="--p:1.26s;--pd:5.1s" points="156,131 156,95 125,113"/></g></g><g transform="translate(560 960) scale(1.4) translate(-101 -128)"><g class="fl" style="--f:15.4s;--fd:-3.8s"><polygon class="ln" pathLength="1" style="--d:1.12s" points="46,66 101,35 101,69 46,100"/><polygon class="ln" pathLength="1" style="--d:1.54s" points="46,188 101,157 101,191 46,222"/><polygon class="ln" pathLength="1" style="--d:0.03s" points="101,66 156,35 156,69 101,100"/><polygon class="ln" pathLength="1" style="--d:1.02s" points="101,188 156,157 156,191 101,222"/><polygon class="ln" pathLength="1" style="--d:0.77s" points="101,90 68,110 101,130"/><polygon class="ln" pathLength="1" style="--d:1.17s" points="101,126 134,146 101,166"/><polygon class="ln" pathLength="1" style="--d:0.51s" points="46,125 46,161 77,143"/><polygon class="ln" pathLength="1" style="--d:1.60s" points="156,131 156,95 125,113"/><polygon class="pl" pathLength="1" style="--p:0.68s;--pd:7.2s" points="46,66 101,35 101,69 46,100"/><polygon class="pl" pathLength="1" style="--p:6.63s;--pd:8.6s" points="46,188 101,157 101,191 46,222"/><polygon class="pl" pathLength="1" style="--p:6.63s;--pd:7.8s" points="101,66 156,35 156,69 101,100"/><polygon class="pl" pathLength="1" style="--p:7.14s;--pd:8.7s" points="101,188 156,157 156,191 101,222"/><polygon class="pl" pathLength="1" style="--p:3.17s;--pd:7.7s" points="101,90 68,110 101,130"/><polygon class="pl" pathLength="1" style="--p:8.11s;--pd:8.5s" points="101,126 134,146 101,166"/><polygon class="pl" pathLength="1" style="--p:3.75s;--pd:8.2s" points="46,125 46,161 77,143"/><polygon class="pl" pathLength="1" style="--p:7.77s;--pd:7.3s" points="156,131 156,95 125,113"/></g></g></svg><svg class="ss-lines ss-near" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice"><g transform="translate(70 140) scale(1.6) translate(-101 -128)"><g class="fl" style="--f:13.1s;--fd:-6.8s"><polygon class="ln" pathLength="1" style="--d:0.93s" points="46,66 101,35 101,69 46,100"/><polygon class="ln" pathLength="1" style="--d:0.97s" points="46,188 101,157 101,191 46,222"/><polygon class="ln" pathLength="1" style="--d:0.13s" points="101,66 156,35 156,69 101,100"/><polygon class="ln" pathLength="1" style="--d:1.02s" points="101,188 156,157 156,191 101,222"/><polygon class="ln" pathLength="1" style="--d:1.59s" points="101,90 68,110 101,130"/><polygon class="ln" pathLength="1" style="--d:1.41s" points="101,126 134,146 101,166"/><polygon class="ln" pathLength="1" style="--d:1.17s" points="46,125 46,161 77,143"/><polygon class="ln" pathLength="1" style="--d:0.62s" points="156,131 156,95 125,113"/><polygon class="pl" pathLength="1" style="--p:6.62s;--pd:7.3s" points="46,66 101,35 101,69 46,100"/><polygon class="pl" pathLength="1" style="--p:3.96s;--pd:8.4s" points="46,188 101,157 101,191 46,222"/><polygon class="pl" pathLength="1" style="--p:0.75s;--pd:8.0s" points="101,66 156,35 156,69 101,100"/><polygon class="pl" pathLength="1" style="--p:0.27s;--pd:7.4s" points="101,188 156,157 156,191 101,222"/><polygon class="pl" pathLength="1" style="--p:4.33s;--pd:5.9s" points="101,90 68,110 101,130"/><polygon class="pl" pathLength="1" style="--p:6.29s;--pd:7.0s" points="101,126 134,146 101,166"/><polygon class="pl" pathLength="1" style="--p:5.53s;--pd:8.7s" points="46,125 46,161 77,143"/><polygon class="pl" pathLength="1" style="--p:2.30s;--pd:5.0s" points="156,131 156,95 125,113"/></g></g><g transform="translate(960 560) scale(3.0) translate(-101 -128)"><g class="fl" style="--f:14.2s;--fd:-2.8s"><polygon class="ln" pathLength="1" style="--d:0.32s" points="46,66 101,35 101,69 46,100"/><polygon class="ln" pathLength="1" style="--d:0.27s" points="46,188 101,157 101,191 46,222"/><polygon class="ln" pathLength="1" style="--d:1.45s" points="101,66 156,35 156,69 101,100"/><polygon class="ln" pathLength="1" style="--d:1.06s" points="101,188 156,157 156,191 101,222"/><polygon class="ln" pathLength="1" style="--d:0.71s" points="101,90 68,110 101,130"/><polygon class="ln" pathLength="1" style="--d:1.43s" points="101,126 134,146 101,166"/><polygon class="ln" pathLength="1" style="--d:0.52s" points="46,125 46,161 77,143"/><polygon class="ln" pathLength="1" style="--d:1.07s" points="156,131 156,95 125,113"/><polygon class="pl" pathLength="1" style="--p:1.79s;--pd:6.7s" points="46,66 101,35 101,69 46,100"/><polygon class="pl" pathLength="1" style="--p:7.25s;--pd:8.7s" points="46,188 101,157 101,191 46,222"/><polygon class="pl" pathLength="1" style="--p:7.92s;--pd:6.5s" points="101,66 156,35 156,69 101,100"/><polygon class="pl" pathLength="1" style="--p:5.25s;--pd:6.3s" points="101,188 156,157 156,191 101,222"/><polygon class="pl" pathLength="1" style="--p:1.23s;--pd:7.0s" points="101,90 68,110 101,130"/><polygon class="pl" pathLength="1" style="--p:7.53s;--pd:8.4s" points="101,126 134,146 101,166"/><polygon class="pl" pathLength="1" style="--p:6.40s;--pd:8.8s" points="46,125 46,161 77,143"/><polygon class="pl" pathLength="1" style="--p:2.49s;--pd:5.7s" points="156,131 156,95 125,113"/></g></g></svg><div class="ss-stars" id="ssStars"></div></div>
     <nav class="ss-nav">
       <a class="ss-brand" href="#top" onclick="location.reload();return false;" aria-label="SparkScale - odśwież stronę"><img class="ss-logo" width="103" height="30" src="img/logo.webp" alt="sparkscale"></a>
-      <div class="snw"><button class="sn-burger" type="button" aria-expanded="false" aria-label="Menu"><b></b>Menu</button><nav class="sn" aria-label="Główne menu"><div class="sn-dd"><a class="sn-top" href="#filary">Systemy i produkty <i></i></a><div class="sn-menu"><div class="sn-box"><a href="#filary">Scalowalny system wzrostu<small>Marka, AI, aplikacje, strony, SEO</small></a><a href="dla-biznesu.html">Systemy dla firm<small>Jak budujemy system firmy krok po kroku</small></a><a href="#sysDemo">Automatyzacje AI<small>Ręczna robota zamieniona w system</small></a><a href="siec.html">Nasz własny system<small>Narzędzia i agenci, na których sami pracujemy</small></a></div></div></div><a href="#proces">Proces</a><a href="#realizacje">Realizacje</a><a href="dla-influencera.html">Rynek Influencerów</a><a href="#o-nas">O nas</a><a href="#faq">FAQ</a><a class="sn-cta" href="#kontakt">Kontakt</a></nav></div>
+      <div class="snw"><button class="sn-burger" type="button" aria-expanded="false" aria-label="Menu"><b></b>Menu</button><nav class="sn" aria-label="Główne menu"><div class="sn-dd"><a class="sn-top" href="#filary">Systemy i produkty <i></i></a><div class="sn-menu"><div class="sn-box"><a href="#filary">Scalowalny system wzrostu<small>Marka, AI, aplikacje, strony, SEO</small></a><a href="dla-biznesu.html">Systemy dla firm<small>Jak budujemy system firmy krok po kroku</small></a><a href="#sysDemo">Automatyzacje AI<small>Ręczna robota zamieniona w system</small></a><a href="siec.html">Nasz własny system<small>Narzędzia i agenci, na których sami pracujemy</small></a></div></div></div><a href="#proces">Proces</a><a href="#realizacje">Realizacje</a><a href="#social">Social media</a><a href="dla-influencera.html">Rynek Influencerów</a><a href="#o-nas">O nas</a><a href="#faq">FAQ</a><a class="sn-cta" href="#kontakt">Kontakt</a></nav></div>
       <div class="ss-right"><a class="ss-sn" href="https://164.132.243.94:8444/login" aria-label="Zaloguj się do sieci SecuroServ" title="Panel Spark Scale — logowanie do sieci SecuroServ"><svg viewBox="0 0 180 150" aria-hidden="true"><polygon points="90,6 4,146 90,146" fill="#c8282e"/><polygon points="90,6 176,146 90,146" fill="#9a1c21"/><path d="M30 92Q90 36 150 92Q90 148 30 92Z" fill="#fff"/><circle cx="90" cy="92" r="23" fill="#c8282e"/></svg><span class="dl">Zaloguj się do sieci SecuroServ</span><span class="kr">SecuroServ</span></a><a class="ss-cta ss-cta-sm" href="#kontakt">Porozmawiajmy</a></div>
     </nav>
     <div class="ss-hlogo" id="ssHlogo" aria-hidden="true"><div class="ss-hlogo-glow"></div><svg viewBox="38 26 126 204"><polygon class="hb" data-cy="67.5" points="46,66 101,35 101,69 46,100"/><polygon class="hb" data-cy="189.5" points="46,188 101,157 101,191 46,222"/><polygon class="hb" data-cy="67.5" points="101,66 156,35 156,69 101,100"/><polygon class="hb" data-cy="189.5" points="101,188 156,157 156,191 101,222"/><polygon class="hb" data-cy="110.0" points="101,90 68,110 101,130"/><polygon class="hb" data-cy="146.0" points="101,126 134,146 101,166"/><polygon class="ht" id="ssHtL" points="46,125 46,161 77,143"/><polygon class="ht" id="ssHtR" points="156,131 156,95 125,113"/></svg></div>
@@ -288,6 +397,109 @@
       </a>
     </div>
   </section>
+
+  <!-- SOCIAL MEDIA: realizacje (liczby, taśma z treściami, case studies, proces) -->
+  <section class="ss-sec ss-social" id="social">
+    <div class="ss-head">
+      <div class="ss-kicker reveal">SOCIAL MEDIA</div>
+      <h2 class="ss-h2 reveal">Treści, które ludzie <span class="soc-o">naprawdę oglądają</span></h2>
+      <p class="ss-lead reveal">Prowadzimy social media firm i zarządzamy profilami twórców. Planujemy, nagrywamy, montujemy i&nbsp;publikujemy, a&nbsp;potem sprawdzamy, co działa. Poniżej liczby z&nbsp;profili, którymi się zajmujemy.</p>
+    </div>
+
+    <div class="soc-stats">
+      <div class="soc-stat reveal"><span class="soc-num" data-to="80" data-suf=" mln<em>+</em>">0</span><p>wyświetleń na profilach, którymi zarządzamy</p></div>
+      <div class="soc-stat reveal" style="transition-delay:.08s"><span class="soc-num" data-to="6.6" data-dec="1" data-suf=" mln">0</span><p>wyświetleń w&nbsp;jeden miesiąc na profilu Olisie</p></div>
+      <div class="soc-stat reveal" style="transition-delay:.16s"><span class="soc-num" data-to="95" data-suf="<em>%</em>">0</span><p>widzów Reelsów Olisie spoza grona obserwujących</p></div>
+      <div class="soc-stat reveal" style="transition-delay:.24s"><span class="soc-num" data-to="4.4" data-dec="1" data-suf=" mln">0</span><p>udostępnień materiałów Kryspina w&nbsp;60 dni</p></div>
+    </div>
+
+    <div class="soc-reels reveal" id="socReels">
+      <div class="soc-track">
+        <figure class="soc-item v"><img src="img/social/olisie-dzieci.webp" alt="Olisie: Typowe dzieci w tych czasach, 3 mln wyświetleń na YouTube" width="540" height="720" loading="lazy" decoding="async"></figure>
+        <figure class="soc-item v"><img src="img/social/pao-dom.webp" alt="Rolka PAO Elite: jak ten dom odmłodniał o 15 lat" width="405" height="540" loading="lazy" decoding="async"><figcaption class="soc-cap"><span class="soc-chip biz">Dla firmy</span><b>Rolka z&nbsp;realizacji</b><small>PAO Elite · Reels</small></figcaption></figure>
+        <figure class="soc-item v"><img src="img/social/kryspin.webp" alt="Krystian Mazur, twórca Kryspin" width="540" height="720" loading="lazy" decoding="async"><figcaption class="soc-cap"><span class="soc-chip">Twórca</span><b>57 mln wyświetleń w&nbsp;60 dni</b><small>Kryspin · TikTok</small></figcaption></figure>
+        <figure class="soc-item sq"><span class="soc-chip biz">Post · PAO Elite</span><img src="img/social/pao-post1.webp" alt="Post sprzedażowy PAO Elite" width="640" height="640" loading="lazy" decoding="async"></figure>
+        <figure class="soc-item v"><img src="img/social/olisie-ziomek.webp" alt="Olisie: Kiedy ziomek naoglądał się chajzerów, 467 tys. wyświetleń na Instagramie" width="540" height="720" loading="lazy" decoding="async"></figure>
+        <figure class="soc-item v"><img src="img/social/pao-48h.webp" alt="Rolka PAO Elite z budowy" width="405" height="540" loading="lazy" decoding="async"><figcaption class="soc-cap"><span class="soc-chip biz">Dla firmy</span><b>Rolka z&nbsp;budowy</b><small>PAO Elite · Reels</small></figcaption></figure>
+        <figure class="soc-item sq"><span class="soc-chip biz">Przed i po · PAO Elite</span><img src="img/social/pao-przedpo.webp" alt="Grafika przed i po, PAO Elite" width="640" height="640" loading="lazy" decoding="async"></figure>
+        <figure class="soc-item v"><img src="img/social/olisie-silnik.webp" alt="Olisie: Stał minutę na włączonym silniku, 350 tys. wyświetleń na YouTube" width="540" height="720" loading="lazy" decoding="async"></figure>
+        <figure class="soc-item v"><img src="img/social/pao-woda.webp" alt="Rolka edukacyjna PAO Elite" width="405" height="540" loading="lazy" decoding="async"><figcaption class="soc-cap"><span class="soc-chip biz">Dla firmy</span><b>Rolka poradnikowa</b><small>PAO Elite · Reels</small></figcaption></figure>
+        <figure class="soc-item sq"><span class="soc-chip biz">Post · PAO Elite</span><img src="img/social/pao-post2.webp" alt="Post z ofertą sezonową PAO Elite" width="640" height="640" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <h3 class="soc-cases-h reveal">Trzy profile, trzy różne cele</h3>
+    <div class="soc-cases">
+      <a class="soc-case reveal" href="olisie/">
+        <div class="soc-case-top"><img class="soc-ava" src="img/social/ava-olisie.webp" alt="" width="46" height="46" loading="lazy"><div><span class="soc-tag">Produkcja contentu</span><h3>Olisie</h3></div></div>
+        <p>Profil komediowy z&nbsp;Poznania, który prowadzimy od A do Z: scenariusze, nagrania, montaż, napisy i&nbsp;publikacja na YouTube, TikToku i&nbsp;Instagramie.</p>
+        <div class="soc-kpis">
+          <div class="soc-kpi"><b>23 mln+</b><span>wyświetleń łącznie na TikToku i&nbsp;YouTube</span></div>
+          <div class="soc-kpi"><b>3 mln</b><span>najlepszy film na YouTube</span></div>
+          <div class="soc-kpi"><b>390 tys.</b><span>wyświetleń skeczu z&nbsp;marką JuicedUp</span></div>
+        </div>
+        <span class="soc-more">Zobacz profil <i>→</i></span>
+      </a>
+      <a class="soc-case reveal" href="krystian-mazur/" style="transition-delay:.1s">
+        <div class="soc-case-top"><img class="soc-ava" src="img/social/ava-kryspin.webp" alt="" width="46" height="46" loading="lazy"><div><span class="soc-tag">Zarządzanie twórcą</span><h3>Krystian Mazur · Kryspin</h3></div></div>
+        <p>Twórca z&nbsp;TikToka i&nbsp;Instagrama. Zajmujemy się współpracami z&nbsp;markami, media kitem i&nbsp;stroną twórcy.</p>
+        <div class="soc-kpis">
+          <div class="soc-kpi"><b>57 mln</b><span>wyświetleń w&nbsp;60 dni na dwóch kontach TikTok</span></div>
+          <div class="soc-kpi"><b>441 tys.</b><span>obserwujących na TikToku</span></div>
+          <div class="soc-kpi"><b>4,4 mln</b><span>udostępnień w&nbsp;60 dni</span></div>
+        </div>
+        <p class="soc-note">Marki w&nbsp;materiałach: <b>Buzzwear</b>, <b>KumamTo</b>, <b>Pan Ziemniak</b></p>
+        <span class="soc-more">Zobacz profil <i>→</i></span>
+      </a>
+      <a class="soc-case reveal" href="https://pao-elite.pl/" target="_blank" rel="noopener" style="transition-delay:.2s">
+        <div class="soc-case-top"><span class="soc-ava txt">PE</span><div><span class="soc-tag">Social media firmy</span><h3>PAO Elite</h3></div></div>
+        <p>Firma remontowo-budowlana. Pokazujemy prawdziwe realizacje, a&nbsp;nie stockowe zdjęcia, i&nbsp;zamieniamy je w&nbsp;treści, które sprzedają.</p>
+        <ul class="soc-list">
+          <li>Rolki przed i&nbsp;po z&nbsp;realizacji</li>
+          <li>Sesje zdjęciowe i&nbsp;nagrania na budowie</li>
+          <li>Posty z&nbsp;ofertą sezonową</li>
+          <li>Kampanie Meta Ads</li>
+        </ul>
+        <span class="soc-more">Zobacz też ich stronę od nas <i>→</i></span>
+      </a>
+    </div>
+
+    <h3 class="soc-flow-h reveal">Jak prowadzimy social media firmy</h3>
+    <div class="soc-flow reveal" id="socFlow">
+      <div class="soc-step" style="--i:0"><span class="soc-dot"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span><h4>Plan treści</h4><p>Tematy, formaty i&nbsp;kalendarz publikacji na cały miesiąc.</p></div>
+      <div class="soc-step" style="--i:1"><span class="soc-dot"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></span><h4>Nagrania</h4><p>Przyjeżdżamy i&nbsp;nagrywamy u&nbsp;Ciebie: ludzi, realizacje, kulisy.</p></div>
+      <div class="soc-step" style="--i:2"><span class="soc-dot"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span><h4>Montaż</h4><p>Rolki z&nbsp;mocnym początkiem, napisami i&nbsp;muzyką.</p></div>
+      <div class="soc-step" style="--i:3"><span class="soc-dot"><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></span><h4>Publikacja</h4><p>Facebook, Instagram, TikTok i&nbsp;LinkedIn w&nbsp;stałym rytmie.</p></div>
+      <div class="soc-step" style="--i:4"><span class="soc-dot"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></svg></span><h4>Raport</h4><p>Co działa, co poprawiamy i&nbsp;co robimy w&nbsp;kolejnym miesiącu.</p></div>
+    </div>
+
+    <div class="soc-cta reveal">
+      <div><h3>Chcesz, żeby Twoją firmę też oglądano?</h3><p>Pokażemy, jakie treści mają sens w&nbsp;Twojej branży.</p></div>
+      <div class="soc-cta-btns"><a class="ss-cta" href="#kontakt">Porozmawiajmy</a><a class="soc-ghost" href="dla-influencera.html">Strefa twórców</a></div>
+    </div>
+    <p class="soc-src">Dane z&nbsp;paneli YouTube Studio, TikTok i&nbsp;Instagram. Olisie: wyniki łączne na 2.11.2026, okresy miesięczne do 12.10.2026. Kryspin: 2.09-31.10.2026. „80 mln+” to suma wyświetleń Olisie (TikTok i&nbsp;YouTube) i&nbsp;Kryspina (TikTok, 60 dni).</p>
+  </section>
+  <script>
+  (function(){
+    var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var sec=document.getElementById('social'); if(!sec) return;
+    // taśma: duplikat do płynnej pętli, pauza poza ekranem
+    var reels=document.getElementById('socReels'), track=reels.querySelector('.soc-track');
+    if(!RM){ Array.prototype.slice.call(track.children).forEach(function(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('img').forEach(function(i){i.alt='';});track.appendChild(c);}); }
+    new IntersectionObserver(function(es){reels.classList.toggle('off',!es[0].isIntersecting);},{rootMargin:'100px'}).observe(reels);
+    // liczniki
+    function fmt(v,d){return v.toFixed(d).replace('.',',');}
+    function run(el){
+      var to=parseFloat(el.dataset.to), d=+(el.dataset.dec||0), suf=el.dataset.suf||'', t0=null, dur=1600;
+      if(RM){el.innerHTML=fmt(to,d)+suf;return;}
+      (function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);el.innerHTML=fmt(to*e,d)+suf;if(p<1)requestAnimationFrame(step);})(performance.now());
+    }
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target);io.unobserve(e.target);}});},{threshold:.6});
+    sec.querySelectorAll('.soc-num').forEach(function(n){io.observe(n);});
+    // poświata za kursorem na kartach
+    sec.querySelectorAll('.soc-case').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');});});
+  })();
+  </script>
 
   <!-- DEDYKOWANE APLIKACJE -->
   <section class="ss-sec ss-apps" id="aplikacje">
