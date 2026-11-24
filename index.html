@@ -122,6 +122,124 @@ to{transform:scale(1.07)}}
 .ss-social .soc-item img{animation:none}
 .ss-social .soc-flow::after,.ss-social .soc-stat::after{transition:none}
 .ss-social .soc-step,.ss-social .soc-dot{transition:none}}
+
+.ss-social .soc-item.p45{width:288px}
+.ss-social .soc-chip.ai{background:linear-gradient(90deg,#7b5cff,#ff8900);border-color:transparent;color:#fff}
+/* karta AI: Niezmyślone */
+.ss-social .soc-ai{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;margin:0;padding:34px 36px;border-radius:22px;border:1px solid rgba(255,137,0,.28);overflow:hidden;
+  background:radial-gradient(700px circle at 100% 0%,rgba(123,92,255,.16),transparent 55%),radial-gradient(600px circle at 0% 100%,rgba(255,137,0,.12),transparent 60%),linear-gradient(180deg,#111115,#0c0c0f)}
+.ss-social .soc-ai h3{font-family:'Space Grotesk';font-weight:700;font-size:clamp(24px,2.4vw,32px);letter-spacing:-.6px;line-height:1.1;margin:4px 0 12px}
+.ss-social .soc-ai>div>p{font-size:15.5px;line-height:1.6;color:var(--mut2);max-width:560px}
+.ss-social .soc-ai .soc-kpis{grid-template-columns:repeat(2,1fr);margin:22px 0 22px}
+.ss-social .soc-pipe{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ss-social .soc-pipe span{font-family:'Space Grotesk';font-weight:600;font-size:13px;padding:7px 12px;border-radius:999px;border:1px solid #2a2a31;color:var(--mut2);background:#0a0a0c;animation:socPipe 6s infinite;animation-delay:calc(var(--i)*1.5s)}
+.ss-social .soc-pipe i{font-style:normal;color:#3a3a42}
+@keyframes socPipe{0%,30%{color:var(--mut2);border-color:#2a2a31;box-shadow:none}6%,22%{color:#fff;border-color:var(--o);box-shadow:0 0 18px rgba(255,137,0,.35)}}
+/* telefon z lektorem AI */
+.ss-social .soc-ph{position:relative;justify-self:center;width:250px;height:444px;border-radius:34px;padding:10px;background:#050506;border:1px solid #2a2a31;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 6px #121216}
+.ss-social .soc-ph-in{position:relative;height:100%;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:18px 16px 16px;
+  background:radial-gradient(260px circle at 50% 30%,rgba(255,137,0,.22),transparent 65%),radial-gradient(260px circle at 50% 100%,rgba(123,92,255,.25),transparent 65%),#0b0b0e}
+.ss-social .soc-ph-top{display:flex;flex-direction:column;align-items:flex-start;gap:7px;font-family:'Space Grotesk';font-weight:600;font-size:12px;color:#fff}
+.ss-social .soc-ph-top em{font-style:normal;font-size:10px;letter-spacing:1px;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,.1);color:var(--mut2)}
+.ss-social .soc-say{font-family:'Space Grotesk';font-weight:700;font-size:21px;line-height:1.2;letter-spacing:-.3px;text-align:center;color:#fff;padding:0 22px;margin-top:-40px}
+.ss-social .soc-say span{display:inline-block;opacity:.18;animation:socWord 7s infinite;animation-delay:calc(var(--w)*.35s)}
+@keyframes socWord{0%{opacity:.18;color:#fff}4%{opacity:1;color:#FFD34D}12%{color:#fff}80%{opacity:1}92%,100%{opacity:.18}}
+.ss-social .soc-views{position:absolute;right:12px;bottom:76px;display:grid;gap:14px;text-align:center;font-family:'Space Grotesk';font-weight:700;font-size:11px;color:#fff}
+.ss-social .soc-views b{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 3px;border-radius:50%;background:rgba(255,255,255,.12);font-size:15px}
+.ss-social .soc-voice{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.08)}
+.ss-social .soc-voice small{font-family:'Space Grotesk';font-weight:600;font-size:11px;color:#fff;white-space:nowrap}
+.ss-social .soc-wave{display:flex;align-items:center;gap:3px;height:26px;flex:1}
+.ss-social .soc-wave i{flex:1;height:100%;border-radius:3px;background:linear-gradient(180deg,var(--o2),var(--o));transform:scaleY(.2);animation:socWave 1.1s ease-in-out infinite;animation-delay:calc(var(--b)*-.13s)}
+@keyframes socWave{0%,100%{transform:scaleY(.18)}50%{transform:scaleY(1)}}
+@media(max-width:1020px){.ss-social .soc-ai{grid-template-columns:1fr;gap:30px;padding:28px 24px}}
+@media(max-width:720px){.ss-social .soc-ai .soc-kpis{grid-template-columns:1fr}.ss-social .soc-item.p45{width:224px}}
+@media(prefers-reduced-motion:reduce){.ss-social .soc-say span{animation:none;opacity:1}.ss-social .soc-wave i,.ss-social .soc-pipe span{animation:none}}
+
+/* karuzela kanałów AI */
+.ss-social .soc-aiw{margin:-36px 0 80px}
+.ss-social .soc-aiw-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:18px}
+.ss-social .soc-aiw-head .soc-cases-h{margin:4px 0 0}
+.ss-social .soc-nav{display:flex;align-items:center;gap:10px;flex:none}
+.ss-social .soc-count{font-family:'Space Grotesk';font-weight:600;font-size:14px;color:var(--mut);margin-right:6px;font-variant-numeric:tabular-nums}
+.ss-social .soc-count b{color:#fff}
+.ss-social .soc-arr{width:44px;height:44px;border-radius:50%;border:1px solid #2a2a31;background:#0f0f12;color:#fff;font-size:18px;cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
+.ss-social .soc-arr:hover{border-color:var(--o);background:rgba(255,137,0,.12);transform:translateY(-1px)}
+.ss-social .soc-aitrack{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;outline:none;border-radius:22px}
+.ss-social .soc-aitrack::-webkit-scrollbar{display:none}
+.ss-social .soc-ai{scroll-snap-align:start;margin:0}
+.ss-social .soc-dots{display:flex;justify-content:center;gap:8px;margin-top:18px}
+.ss-social .soc-dot2{width:8px;height:8px;border-radius:999px;border:0;padding:0;background:#33333b;cursor:pointer;transition:width .35s,background .35s}
+.ss-social .soc-dot2.on{width:28px;background:var(--o)}
+.ss-social .soc-ph-who{display:flex;align-items:center;gap:7px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ss-social .soc-ph-ava{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;overflow:hidden;background:var(--acc,#FF8900);color:#0A0A0B;font-size:10px;font-weight:700}
+.ss-social .soc-ph-ava img{width:100%;height:100%;object-fit:cover}
+.ss-social .soc-ph-in{background-color:#0b0b0e}
+.ss-social .ph-andrzej{--acc:#e5484d}
+.ss-social .ph-andrzej .soc-ph-in{background:radial-gradient(260px circle at 50% 30%,rgba(229,72,77,.28),transparent 65%),radial-gradient(260px circle at 50% 100%,rgba(255,137,0,.18),transparent 65%),#0b0b0e}
+.ss-social .ph-szpilka{--acc:#ff4fa3}
+.ss-social .ph-szpilka .soc-ph-in{background:linear-gradient(180deg,rgba(11,11,14,.55),rgba(11,11,14,.2) 40%,rgba(11,11,14,.9)),var(--bg) center/cover,#0b0b0e}
+.ss-social .ph-zmys{--acc:#a7bf9f}
+.ss-social .ph-zmys .soc-ph-in{background:radial-gradient(260px circle at 50% 25%,rgba(167,191,159,.35),transparent 65%),radial-gradient(260px circle at 50% 100%,rgba(255,178,89,.18),transparent 65%),#0d100d}
+.ss-social .ph-kadr{--acc:#ff3b30}
+.ss-social .ph-kadr .soc-ph-in{background:radial-gradient(260px circle at 50% 40%,rgba(255,255,255,.08),transparent 65%),#09090b}
+.ss-social .ph-kadr .soc-say{position:relative;padding:18px 26px}
+.ss-social .ph-kadr .soc-say::before,.ss-social .ph-kadr .soc-say::after{content:'';position:absolute;width:22px;height:22px;border:2px solid #fff;animation:socFrame 3s ease-in-out infinite}
+.ss-social .ph-kadr .soc-say::before{left:4px;top:0;border-right:0;border-bottom:0}
+.ss-social .ph-kadr .soc-say::after{right:4px;bottom:0;border-left:0;border-top:0;border-color:#ff3b30}
+@keyframes socFrame{0%,100%{transform:scale(1)}50%{transform:scale(.85)}}
+.ss-social .ph-szpilka .soc-wave i,.ss-social .ph-zmys .soc-wave i,.ss-social .ph-andrzej .soc-wave i,.ss-social .ph-kadr .soc-wave i{background:linear-gradient(180deg,#fff,var(--acc))}
+/* Flouze */
+.ss-social .soc-fz{position:relative;margin-bottom:80px;padding:34px 36px 0;border-radius:22px;border:1px solid #26262c;overflow:hidden;
+  background:radial-gradient(800px circle at 100% 0%,rgba(255,255,255,.05),transparent 55%),linear-gradient(180deg,#111115,#09090b)}
+.ss-social .soc-fz-head{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:end;margin-bottom:26px}
+.ss-social .soc-fz h3{font-family:'Space Grotesk';font-weight:700;font-size:clamp(24px,2.4vw,32px);letter-spacing:-.6px;line-height:1.1;margin:4px 0 12px}
+.ss-social .soc-fz-txt>p{font-size:15.5px;line-height:1.6;color:var(--mut2)}
+.ss-social .soc-fz-tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ss-social .soc-fz-tags li{font-family:'Space Grotesk';font-weight:600;font-size:13px;padding:7px 12px;border-radius:999px;border:1px solid #2a2a31;background:#0a0a0c;color:#E6E6E3}
+.ss-social .soc-fz-links{display:flex;flex-wrap:wrap;gap:22px}
+.ss-social .soc-fz-links .soc-more:hover i{transform:translateX(4px)}
+.ss-social .soc-fz-grid{display:grid;grid-template-columns:1.05fr 1fr .9fr .9fr;grid-auto-rows:220px;gap:10px;
+  grid-template-areas:"p d w k" "p d s m"}
+.ss-social .soc-fz-grid figure{position:relative;border-radius:14px;overflow:hidden;background:#141418;
+  clip-path:inset(100% 0 0 0 round 14px);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1);transition-delay:calc(.15s + var(--i)*.12s)}
+.ss-social .soc-fz.in .soc-fz-grid figure{clip-path:inset(0 0 0 0 round 14px)}
+.ss-social .soc-fz-grid img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.18);transition:transform 1.6s cubic-bezier(.2,.7,.2,1),filter .5s;transition-delay:calc(.15s + var(--i)*.12s);filter:grayscale(.35) contrast(1.05)}
+.ss-social .soc-fz.in .soc-fz-grid img{transform:scale(1)}
+.ss-social .soc-fz-grid figure:hover img{transform:scale(1.06);filter:none;transition-delay:0s;transition-duration:.6s}
+.ss-social .soc-fz-grid figcaption{position:absolute;left:10px;bottom:10px;font-family:'Space Grotesk';font-weight:600;font-size:12px;letter-spacing:.4px;padding:5px 10px;border-radius:999px;
+  background:rgba(10,10,11,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
+.ss-social .soc-fz-grid figure:hover figcaption{opacity:1;transform:none}
+.ss-social .fz-p{grid-area:p}.ss-social .fz-d{grid-area:d}.ss-social .fz-w{grid-area:w}.ss-social .fz-k{grid-area:k}.ss-social .fz-s{grid-area:s}.ss-social .fz-m{grid-area:m}
+.ss-social .soc-fz-band{margin:22px -36px 0;padding:14px 0;border-top:1px solid #1d1d22;overflow:hidden;background:#0a0a0c}
+.ss-social .soc-fz-band>div{display:flex;gap:22px;width:max-content;white-space:nowrap;animation:socBand 38s linear infinite;font-family:'Space Grotesk';font-weight:700;font-size:15px;letter-spacing:3px;color:#3b3b44}
+.ss-social .soc-fz-band span:nth-of-type(2n){color:#E6E6E3}
+.ss-social .soc-fz-band i{font-style:normal;color:var(--o)}
+@keyframes socBand{to{transform:translateX(-50%)}}
+@media(max-width:1020px){.ss-social .soc-fz{padding:28px 24px 0}.ss-social .soc-fz-head{grid-template-columns:1fr;gap:18px}.ss-social .soc-fz-band{margin:20px -24px 0}
+  .ss-social .soc-fz-grid{grid-template-columns:1fr 1fr;grid-auto-rows:170px;grid-template-areas:"p d" "p d" "w k" "s m" "s m"}}
+@media(prefers-reduced-motion:reduce){.ss-social .soc-fz-grid figure{clip-path:none;transition:none}.ss-social .soc-fz-grid img{transform:none;transition:none}.ss-social .soc-fz-band>div{animation:none}}
+/* branże */
+.ss-social .soc-br{margin-bottom:80px}
+.ss-social .soc-br-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:22px}
+.ss-social .soc-br-head .soc-cases-h{margin:4px 0 0}
+.ss-social .soc-br-c{text-align:right;font-family:'Space Grotesk';font-weight:600;font-size:15px;color:var(--mut2)}
+.ss-social .soc-br-c b{color:var(--o);font-size:22px}
+.ss-social .soc-br-c span{display:block;margin-top:4px;font-family:'Inter';font-weight:400;font-size:13px;color:var(--mut)}
+.ss-social .soc-inds{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ss-social .soc-ind{position:relative;padding:18px 16px 16px;border-radius:16px;border:1px solid #222228;background:linear-gradient(180deg,#111115,#0c0c0f);
+  opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s,border-color .3s;transition-delay:calc(var(--i)*.07s)}
+.ss-social .soc-inds.in .soc-ind{opacity:1;transform:none}
+.ss-social .soc-ind:hover{border-color:rgba(255,137,0,.45);transition-delay:0s}
+.ss-social .soc-cc{position:absolute;top:14px;right:14px;font-family:'Space Grotesk';font-weight:700;font-size:10.5px;letter-spacing:1px;padding:3px 7px;border-radius:6px;background:#1b1b21;color:var(--o2)}
+.ss-social .soc-ind h4{font-family:'Space Grotesk';font-weight:700;font-size:15.5px;line-height:1.2;padding-right:30px;margin-bottom:10px}
+.ss-social .soc-ind b{display:block;font-family:'Space Grotesk';font-weight:600;font-size:13px;color:#fff;margin-bottom:4px}
+.ss-social .soc-ind p{font-size:12.5px;line-height:1.45;color:var(--mut)}
+.ss-social .soc-ind.wide{grid-column:span 2;background:radial-gradient(400px circle at 100% 0%,rgba(123,92,255,.14),transparent 60%),linear-gradient(180deg,#111115,#0c0c0f)}
+.ss-social .soc-br-demo{margin-top:14px;font-size:13.5px;color:var(--mut)}
+@media(max-width:1020px){.ss-social .soc-inds{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ss-social .soc-br-head,.ss-social .soc-aiw-head{flex-direction:column;align-items:flex-start}.ss-social .soc-br-c{text-align:left}}
+@media(max-width:720px){.ss-social .soc-ind{padding:14px 13px}.ss-social .soc-cc{position:static;display:inline-block;margin-bottom:8px}.ss-social .soc-ind h4{padding-right:0;font-size:14px}.ss-social .soc-arr{width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){.ss-social .soc-aitrack{scroll-behavior:auto}.ss-social .soc-ind{opacity:1;transform:none;transition:none}.ss-social .ph-kadr .soc-say::before,.ss-social .ph-kadr .soc-say::after{animation:none}}
 </style>
 </head><body><h2 class="sr-only">Makieta strony SparkScale: sekcja hero, manifest z animacją na scroll, pięć filarów, proces, realizacje i kontakt. Ciemny motyw z pomarańczowym akcentem.</h2>
 <div class="ss" id="ssRoot">
@@ -422,13 +540,15 @@ to{transform:scale(1.07)}}
         <figure class="soc-item v"><img src="img/social/olisie-ziomek.webp" alt="Olisie: Kiedy ziomek naoglądał się chajzerów, 467 tys. wyświetleń na Instagramie" width="540" height="720" loading="lazy" decoding="async"></figure>
         <figure class="soc-item v"><img src="img/social/pao-48h.webp" alt="Rolka PAO Elite z budowy" width="405" height="540" loading="lazy" decoding="async"><figcaption class="soc-cap"><span class="soc-chip biz">Dla firmy</span><b>Rolka z&nbsp;budowy</b><small>PAO Elite · Reels</small></figcaption></figure>
         <figure class="soc-item sq"><span class="soc-chip biz">Przed i po · PAO Elite</span><img src="img/social/pao-przedpo.webp" alt="Grafika przed i po, PAO Elite" width="640" height="640" loading="lazy" decoding="async"></figure>
+        <figure class="soc-item p45"><span class="soc-chip ai">AI · Marka z UK</span><img src="img/social/wildpaw-call.webp" alt="Kampania produktowa WildPaw Naturals z grafikami AI" width="576" height="720" loading="lazy" decoding="async"></figure>
         <figure class="soc-item v"><img src="img/social/olisie-silnik.webp" alt="Olisie: Stał minutę na włączonym silniku, 350 tys. wyświetleń na YouTube" width="540" height="720" loading="lazy" decoding="async"></figure>
         <figure class="soc-item v"><img src="img/social/pao-woda.webp" alt="Rolka edukacyjna PAO Elite" width="405" height="540" loading="lazy" decoding="async"><figcaption class="soc-cap"><span class="soc-chip biz">Dla firmy</span><b>Rolka poradnikowa</b><small>PAO Elite · Reels</small></figcaption></figure>
+        <figure class="soc-item sq"><img src="img/social/wildpaw-las.webp" alt="Grafika produktowa AI dla WildPaw Naturals" width="720" height="720" loading="lazy" decoding="async"><figcaption class="soc-cap"><span class="soc-chip ai">AI</span><b>Kampania produktowa z&nbsp;AI</b><small>WildPaw Naturals · Wielka Brytania</small></figcaption></figure>
         <figure class="soc-item sq"><span class="soc-chip biz">Post · PAO Elite</span><img src="img/social/pao-post2.webp" alt="Post z ofertą sezonową PAO Elite" width="640" height="640" loading="lazy" decoding="async"></figure>
       </div>
     </div>
 
-    <h3 class="soc-cases-h reveal">Trzy profile, trzy różne cele</h3>
+    <h3 class="soc-cases-h reveal">Projekty, które prowadzimy</h3>
     <div class="soc-cases">
       <a class="soc-case reveal" href="olisie/">
         <div class="soc-case-top"><img class="soc-ava" src="img/social/ava-olisie.webp" alt="" width="46" height="46" loading="lazy"><div><span class="soc-tag">Produkcja contentu</span><h3>Olisie</h3></div></div>
@@ -464,6 +584,117 @@ to{transform:scale(1.07)}}
       </a>
     </div>
 
+
+    <div class="soc-aiw reveal" id="socAi">
+      <div class="soc-aiw-head">
+        <div><span class="soc-tag">Własne kanały</span><h3 class="soc-cases-h">Kanały AI, które budujemy sami</h3></div>
+        <div class="soc-nav"><span class="soc-count"><b>01</b> / 05</span><button type="button" class="soc-arr" data-d="-1" aria-label="Poprzedni kanał">←</button><button type="button" class="soc-arr" data-d="1" aria-label="Następny kanał">→</button></div>
+      </div>
+      <div class="soc-aitrack" tabindex="0" aria-label="Kanały AI - przewiń w bok">
+      <article class="soc-ai ph-niez" aria-roledescription="slajd" aria-label="1 z 5: Niezmyślone">
+        <div>
+          <span class="soc-tag">Kanał w 100% z AI · własny projekt</span>
+          <h3>Niezmyślone</h3>
+          <p>Kanał, który robimy bez kamery i aktorów. Zmyślone historie o polskich raperach: scenariusz, lektor AI, automatyczny montaż z napisami i publikacja na TikToku, Instagramie i YouTube. Ten sam silnik możemy postawić dla Twojej marki.</p>
+          <div class="soc-kpis"><div class="soc-kpi"><b>1,2 mln+</b><span>wyświetleń na TikToku</span></div><div class="soc-kpi"><b>+800 tys.</b><span>wyświetleń w&nbsp;ostatnie 2 tygodnie</span></div><div class="soc-kpi"><b>396 tys.</b><span>najlepszy film</span></div><div class="soc-kpi"><b>1 dziennie</b><span>nowy film, bez nagrań</span></div></div>
+          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Scenariusz</span><i>→</i><span style="--i:1">Lektor AI</span><i>→</i><span style="--i:2">Montaż z napisami</span><i>→</i><span style="--i:3">Publikacja</span></div>
+        </div>
+        <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in">
+          <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><span>N</span></b>@niezmyslone</span><em>Historia zmyślona</em></div>
+          <div class="soc-say"><span style="--w:0">Malik</span> <span style="--w:1">oddał</span> <span style="--w:2">Kizo</span> <span style="--w:3">samolot</span> <span style="--w:4">z&nbsp;pustym</span> <span style="--w:5">bakiem.</span></div>
+          <div class="soc-views"><div><b>▶</b>396 tys.</div><div><b>↗</b>udostęp.</div></div>
+          <div class="soc-voice"><small>Lektor AI</small><div class="soc-wave"><i style="--b:0"></i><i style="--b:1"></i><i style="--b:2"></i><i style="--b:3"></i><i style="--b:4"></i><i style="--b:5"></i><i style="--b:6"></i><i style="--b:7"></i><i style="--b:8"></i><i style="--b:9"></i><i style="--b:10"></i><i style="--b:11"></i><i style="--b:12"></i><i style="--b:13"></i></div></div>
+        </div></div>
+      </article>
+      <article class="soc-ai ph-andrzej" aria-roledescription="slajd" aria-label="2 z 5: Polski Andrzej">
+        <div>
+          <span class="soc-tag">Dubbing AI · profil tematyczny</span>
+          <h3>Polski Andrzej</h3>
+          <p>Klipy Andrew Tate&apos;a i innych mówców motywacyjnych z polskim dubbingiem AI. Tłumaczenie, głos i montaż robi nasza linia produkcyjna, a my wybieramy fragmenty, które niosą zasięg.</p>
+          <div class="soc-kpis"><div class="soc-kpi"><b>1,1 mln</b><span>wyświetleń na Instagramie w&nbsp;90 dni</span></div><div class="soc-kpi"><b>370 tys.</b><span>kont, do których dotarliśmy w&nbsp;90 dni</span></div><div class="soc-kpi"><b>PL</b><span>dubbing zamiast napisów</span></div><div class="soc-kpi"><b>AI</b><span>tłumaczenie, głos i&nbsp;montaż</span></div></div>
+          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Wybór klipu</span><i>→</i><span style="--i:1">Tłumaczenie</span><i>→</i><span style="--i:2">Dubbing AI</span><i>→</i><span style="--i:3">Montaż</span></div>
+        </div>
+        <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in">
+          <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><span>PA</span></b>@polskiandrzejtatowski</span><em>Dubbing PL</em></div>
+          <div class="soc-say"><span style="--w:0">Twój</span> <span style="--w:1">plan</span> <span style="--w:2">na</span> <span style="--w:3">jutro</span> <span style="--w:4">zaczyna</span> <span style="--w:5">się</span> <span style="--w:6">dziś.</span></div>
+          <div class="soc-views"><div><b>▶</b>1,1 mln</div><div><b>↗</b>udostęp.</div></div>
+          <div class="soc-voice"><small>Dubbing AI</small><div class="soc-wave"><i style="--b:0"></i><i style="--b:1"></i><i style="--b:2"></i><i style="--b:3"></i><i style="--b:4"></i><i style="--b:5"></i><i style="--b:6"></i><i style="--b:7"></i><i style="--b:8"></i><i style="--b:9"></i><i style="--b:10"></i><i style="--b:11"></i><i style="--b:12"></i><i style="--b:13"></i></div></div>
+        </div></div>
+      </article>
+      <article class="soc-ai ph-szpilka" aria-roledescription="slajd" aria-label="3 z 5: Szpilka Records">
+        <div>
+          <span class="soc-tag">Muzyka AI · własna wytwórnia</span>
+          <h3>Szpilka Records</h3>
+          <p>Wytwórnia, która nie istnieje: prześmiewcze piosenki generowane przez AI, od tekstu po teledysk, z serią „Hymn miasta”. Automat sam składa rolki i publikuje je na czterech platformach.</p>
+          <div class="soc-kpis"><div class="soc-kpi"><b>100% AI</b><span>muzyka, wokal i&nbsp;grafiki</span></div><div class="soc-kpi"><b>4 platformy</b><span>TikTok, YouTube, Facebook, Instagram</span></div><div class="soc-kpi"><b>Automat</b><span>montaż i&nbsp;publikacja bez ręcznej pracy</span></div><div class="soc-kpi"><b>Seria</b><span>„Hymn miasta” o polskich miastach</span></div></div>
+          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Tekst</span><i>→</i><span style="--i:1">Piosenka AI</span><i>→</i><span style="--i:2">Teledysk</span><i>→</i><span style="--i:3">Publikacja</span></div>
+        </div>
+        <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in" style="--bg:url(img/social/szpilka-kult.webp)">
+          <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><span>SR</span></b>Szpilka Records</span><em>Muzyka AI</em></div>
+          <div class="soc-say"><span style="--w:0">Halo,</span> <span style="--w:1">Radom!</span></div>
+          <div class="soc-views"><div><b>▶</b>Hymn miasta</div><div><b>↗</b>udostęp.</div></div>
+          <div class="soc-voice"><small>Muzyka AI</small><div class="soc-wave"><i style="--b:0"></i><i style="--b:1"></i><i style="--b:2"></i><i style="--b:3"></i><i style="--b:4"></i><i style="--b:5"></i><i style="--b:6"></i><i style="--b:7"></i><i style="--b:8"></i><i style="--b:9"></i><i style="--b:10"></i><i style="--b:11"></i><i style="--b:12"></i><i style="--b:13"></i></div></div>
+        </div></div>
+      </article>
+      <article class="soc-ai ph-zmys" aria-roledescription="slajd" aria-label="4 z 5: Zmysłownik">
+        <div>
+          <span class="soc-tag">Kanał bez twarzy · beauty i self-care</span>
+          <h3>Zmysłownik</h3>
+          <p>Testy gadżetów beauty i self-care oraz obalanie mitów. Widza prowadzą dwa głosy AI, a filmy składamy w kodzie, więc kolejne odcinki powstają seryjnie.</p>
+          <div class="soc-kpis"><div class="soc-kpi"><b>ok. 30</b><span>odcinków od startu 10.11.2026</span></div><div class="soc-kpi"><b>2 głosy AI</b><span>lektor i&nbsp;lektorka</span></div><div class="soc-kpi"><b>Kod</b><span>montaż, napisy i&nbsp;plansze automatycznie</span></div><div class="soc-kpi"><b>Od zera</b><span>marka, oprawa i&nbsp;kanał</span></div></div>
+          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Temat</span><i>→</i><span style="--i:1">Lektor AI</span><i>→</i><span style="--i:2">Montaż w kodzie</span><i>→</i><span style="--i:3">Publikacja</span></div>
+        </div>
+        <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in">
+          <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><img src="img/social/ava-zmyslownik.webp" alt="" width="28" height="28" loading="lazy"></b>@zmyslownikk</span><em>Test gadżetu</em></div>
+          <div class="soc-say"><span style="--w:0">Czy</span> <span style="--w:1">ten</span> <span style="--w:2">gadżet</span> <span style="--w:3">naprawdę</span> <span style="--w:4">działa?</span></div>
+          <div class="soc-views"><div><b>▶</b>odc. 30</div><div><b>↗</b>udostęp.</div></div>
+          <div class="soc-voice"><small>Lektorka AI</small><div class="soc-wave"><i style="--b:0"></i><i style="--b:1"></i><i style="--b:2"></i><i style="--b:3"></i><i style="--b:4"></i><i style="--b:5"></i><i style="--b:6"></i><i style="--b:7"></i><i style="--b:8"></i><i style="--b:9"></i><i style="--b:10"></i><i style="--b:11"></i><i style="--b:12"></i><i style="--b:13"></i></div></div>
+        </div></div>
+      </article>
+      <article class="soc-ai ph-kadr" aria-roledescription="slajd" aria-label="5 z 5: KADR">
+        <div>
+          <span class="soc-tag">Automatyczny montaż</span>
+          <h3>KADR</h3>
+          <p>„Polski internet w kadrze”: najgłośniejsze historie z sieci w krótkich editach. Montaż składa nasz skrypt, a my wybieramy tematy i publikujemy na czterech platformach.</p>
+          <div class="soc-kpis"><div class="soc-kpi"><b>12 tys.+</b><span>wyświetleń w&nbsp;pierwszym tygodniu</span></div><div class="soc-kpi"><b>7,3 tys.</b><span>na YouTube w&nbsp;7 dni</span></div><div class="soc-kpi"><b>Skrypt</b><span>montaż bez ręcznej pracy</span></div><div class="soc-kpi"><b>Od zera</b><span>logo, awatar i&nbsp;oprawa kanału</span></div></div>
+          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Temat</span><i>→</i><span style="--i:1">Skrypt montażu</span><i>→</i><span style="--i:2">Oprawa</span><i>→</i><span style="--i:3">Publikacja</span></div>
+        </div>
+        <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in">
+          <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><img src="img/social/ava-kadr.webp" alt="" width="28" height="28" loading="lazy"></b>@kadrinternetu</span><em>Polski internet</em></div>
+          <div class="soc-say"><span style="--w:0">Polski</span> <span style="--w:1">internet</span> <span style="--w:2">w&nbsp;kadrze.</span></div>
+          <div class="soc-views"><div><b>▶</b>12 tys.+</div><div><b>↗</b>udostęp.</div></div>
+          <div class="soc-voice"><small>Montaż auto</small><div class="soc-wave"><i style="--b:0"></i><i style="--b:1"></i><i style="--b:2"></i><i style="--b:3"></i><i style="--b:4"></i><i style="--b:5"></i><i style="--b:6"></i><i style="--b:7"></i><i style="--b:8"></i><i style="--b:9"></i><i style="--b:10"></i><i style="--b:11"></i><i style="--b:12"></i><i style="--b:13"></i></div></div>
+        </div></div>
+      </article>
+      </div>
+      <div class="soc-dots"><button type="button" class="soc-dot2" aria-label="Pokaż: Niezmyślone"></button><button type="button" class="soc-dot2" aria-label="Pokaż: Polski Andrzej"></button><button type="button" class="soc-dot2" aria-label="Pokaż: Szpilka Records"></button><button type="button" class="soc-dot2" aria-label="Pokaż: Zmysłownik"></button><button type="button" class="soc-dot2" aria-label="Pokaż: KADR"></button></div>
+    </div>
+
+    <div class="soc-fz reveal">
+      <div class="soc-fz-head">
+        <div class="soc-fz-txt">
+          <span class="soc-tag">Własna marka · od zera</span>
+          <h3>Flouze: social media marki streetwear</h3>
+          <p>Markę odzieżową zbudowaliśmy od zera i&nbsp;sami prowadzimy jej kanały. Robimy sesje z&nbsp;autami i&nbsp;w&nbsp;studio, rolki z&nbsp;magazynu i&nbsp;rozpakowań, vlog z&nbsp;budowy studia i&nbsp;zapowiedzi dropów. Do tego sklep z&nbsp;modelami 3D i&nbsp;piksel Meta pod reklamy.</p>
+        </div>
+        <div class="soc-fz-side">
+          <ul class="soc-fz-tags"><li>Sesje zdjęciowe</li><li>Rolki i&nbsp;vlogi</li><li>Zapowiedzi dropów</li><li>Kampania „Missing”</li><li>Sklep 3D + piksel Meta</li></ul>
+          <div class="soc-fz-links"><a class="soc-more" href="https://www.instagram.com/floouzee/" target="_blank" rel="noopener">Instagram @floouzee <i>→</i></a><a class="soc-more" href="https://flouze.pl/" target="_blank" rel="noopener">flouze.pl <i>→</i></a></div>
+        </div>
+      </div>
+      <div class="soc-fz-grid"><figure class="fz-p" style="--i:0"><img src="img/social/fz-porsche.webp" alt="Flouze: sesja z porsche" width="600" height="900" loading="lazy" decoding="async"><figcaption>Sesja z Porsche</figcaption></figure><figure class="fz-d" style="--i:1"><img src="img/social/fz-durango.webp" alt="Flouze: sesja z durango" width="600" height="750" loading="lazy" decoding="async"><figcaption>Sesja z Durango</figcaption></figure><figure class="fz-w" style="--i:2"><img src="img/social/fz-wnetrze.webp" alt="Flouze: detal haftu" width="600" height="600" loading="lazy" decoding="async"><figcaption>Detal haftu</figcaption></figure><figure class="fz-k" style="--i:3"><img src="img/social/fz-pilka.webp" alt="Flouze: drop: paczki gotowe" width="600" height="600" loading="lazy" decoding="async"><figcaption>Drop: paczki gotowe</figcaption></figure><figure class="fz-s" style="--i:4"><img src="img/social/fz-studio.webp" alt="Flouze: sesja w studio" width="600" height="750" loading="lazy" decoding="async"><figcaption>Sesja w studio</figcaption></figure><figure class="fz-m" style="--i:5"><img src="img/social/fz-miasto.webp" alt="Flouze: miasto" width="600" height="750" loading="lazy" decoding="async"><figcaption>Miasto</figcaption></figure></div>
+      <div class="soc-fz-band" aria-hidden="true"><div><span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i> <span>FLOUZE</span><i>✦</i><span>DIRTY MONEY / CLEAN LIFESTYLE</span><i>✦</i></div></div>
+    </div>
+
+    <div class="soc-br">
+      <div class="soc-br-head reveal">
+        <div><span class="soc-tag">Doświadczenie</span><h3 class="soc-cases-h">Branże, w&nbsp;których działaliśmy</h3></div>
+        <p class="soc-br-c"><b>11</b> branż · <b>4</b> kraje<span>Polska · Wielka Brytania · Hiszpania · Szwajcaria</span></p>
+      </div>
+      <ul class="soc-inds reveal"><li class="soc-ind" style="--i:0"><span class="soc-cc">PL</span><h4>Budownictwo i&nbsp;remonty</h4><b>PAO Elite</b><p>Social media, rolki, Meta Ads, strona</p></li><li class="soc-ind" style="--i:1"><span class="soc-cc">PL</span><h4>Dachy i&nbsp;elewacje</h4><b>REVO</b><p>Aplikacja do zarządzania wykonawcami</p></li><li class="soc-ind" style="--i:2"><span class="soc-cc">UK</span><h4>Kosmetyki dla zwierząt</h4><b>WildPaw Naturals</b><p>Etykiety, sesja produktowa, kampania AI, sklep</p></li><li class="soc-ind" style="--i:3"><span class="soc-cc">UK</span><h4>Transport i&nbsp;logistyka</h4><b>Truck Data</b><p>Rolki i&nbsp;Meta Ads dla firm transportowych</p></li><li class="soc-ind" style="--i:4"><span class="soc-cc">PL</span><h4>Przemysł B2B</h4><b>GTM</b><p>Prowadziliśmy kampanie Google Ads i&nbsp;LinkedIn, logo, zmiany na stronie</p></li><li class="soc-ind" style="--i:5"><span class="soc-cc">PL</span><h4>Nieruchomości</h4><b>Freedom Nieruchomości</b><p>Marka osobista agenta i&nbsp;rolki</p></li><li class="soc-ind" style="--i:6"><span class="soc-cc">ES</span><h4>Nieruchomości w&nbsp;Hiszpanii</h4><b>Wyjazdy Inwestycyjne</b><p>Instagram z&nbsp;ofertami premium</p></li><li class="soc-ind" style="--i:7"><span class="soc-cc">CH</span><h4>Praca za granicą</h4><b>NJU JOB</b><p>Facebook i&nbsp;kampanie Meta Ads</p></li><li class="soc-ind" style="--i:8"><span class="soc-cc">PL</span><h4>Moda i&nbsp;streetwear</h4><b>Flouze</b><p>Własna marka: social media, sesje, sklep</p></li><li class="soc-ind" style="--i:9"><span class="soc-cc">PL</span><h4>Twórcy i&nbsp;rozrywka</h4><b>Olisie, Kryspin</b><p>Produkcja contentu i&nbsp;współprace z&nbsp;markami</p></li><li class="soc-ind wide" style="--i:10"><span class="soc-cc">PL</span><h4>Media AI</h4><b>Własne kanały</b><p>Niezmyślone, Szpilka Records, Zmysłownik, KADR, Polski Andrzej: lektor, muzyka i&nbsp;montaż AI</p></li></ul>
+      <p class="soc-br-demo reveal">Dema stron przygotowaliśmy też dla stomatologii, kuchni na wymiar, stolarki okiennej i&nbsp;kamieniarstwa.</p>
+    </div>
+
     <h3 class="soc-flow-h reveal">Jak prowadzimy social media firmy</h3>
     <div class="soc-flow reveal" id="socFlow">
       <div class="soc-step" style="--i:0"><span class="soc-dot"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span><h4>Plan treści</h4><p>Tematy, formaty i&nbsp;kalendarz publikacji na cały miesiąc.</p></div>
@@ -477,7 +708,7 @@ to{transform:scale(1.07)}}
       <div><h3>Chcesz, żeby Twoją firmę też oglądano?</h3><p>Pokażemy, jakie treści mają sens w&nbsp;Twojej branży.</p></div>
       <div class="soc-cta-btns"><a class="ss-cta" href="#kontakt">Porozmawiajmy</a><a class="soc-ghost" href="dla-influencera.html">Strefa twórców</a></div>
     </div>
-    <p class="soc-src">Dane z&nbsp;paneli YouTube Studio, TikTok i&nbsp;Instagram. Olisie: wyniki łączne na 2.11.2026, okresy miesięczne do 12.10.2026. Kryspin: 2.09-31.10.2026. „80 mln+” to suma wyświetleń Olisie (TikTok i&nbsp;YouTube) i&nbsp;Kryspina (TikTok, 60 dni).</p>
+    <p class="soc-src">Dane z&nbsp;paneli YouTube Studio, TikTok i&nbsp;Instagram. Olisie: wyniki łączne na 2.11.2026, okresy miesięczne do 12.10.2026. Kryspin: 2.09-31.10.2026. Niezmyślone: publiczny profil TikTok, 24.11.2026. Polski Andrzej: panel Instagrama, 90 dni do 09.2025. KADR: 17-23.11.2026. „80 mln+” to suma wyświetleń Olisie (TikTok i&nbsp;YouTube) i&nbsp;Kryspina (TikTok, 60 dni).</p>
   </section>
   <script>
   (function(){
@@ -498,6 +729,25 @@ to{transform:scale(1.07)}}
     sec.querySelectorAll('.soc-num').forEach(function(n){io.observe(n);});
     // poświata za kursorem na kartach
     sec.querySelectorAll('.soc-case').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');});});
+  })();
+  </script>
+
+  <script>
+  (function(){
+    var w=document.getElementById('socAi'); if(!w) return;
+    var tr=w.querySelector('.soc-aitrack'), sl=[].slice.call(tr.children), dots=[].slice.call(w.querySelectorAll('.soc-dot2')), cnt=w.querySelector('.soc-count b');
+    var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches, cur=0, timer=null, vis=false, hold=false;
+    function go(i){i=(i+sl.length)%sl.length;tr.scrollTo({left:sl[i].offsetLeft-tr.offsetLeft,behavior:RM?'auto':'smooth'});}
+    function mark(i){cur=i;dots.forEach(function(d,j){d.classList.toggle('on',j===i);d.setAttribute('aria-current',j===i?'true':'false');});cnt.textContent=('0'+(i+1)).slice(-2);}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>.6)mark(sl.indexOf(e.target));});},{root:tr,threshold:[.6]});
+    sl.forEach(function(x){io.observe(x);}); mark(0);
+    w.querySelectorAll('.soc-arr').forEach(function(b){b.addEventListener('click',function(){hold=true;go(cur+(+b.dataset.d));});});
+    dots.forEach(function(d,j){d.addEventListener('click',function(){hold=true;go(j);});});
+    tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();hold=true;go(cur+1);}if(e.key==='ArrowLeft'){e.preventDefault();hold=true;go(cur-1);}});
+    ['pointerdown','touchstart','wheel'].forEach(function(ev){tr.addEventListener(ev,function(){hold=true;},{passive:true});});
+    w.addEventListener('mouseenter',function(){hold=true;}); w.addEventListener('mouseleave',function(){hold=false;});
+    new IntersectionObserver(function(es){vis=es[0].isIntersecting;},{threshold:.4}).observe(w);
+    if(!RM&&window.matchMedia('(min-width: 1021px)').matches) timer=setInterval(function(){if(vis&&!hold&&!document.hidden)go(cur+1);},8000);
   })();
   </script>
 
