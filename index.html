@@ -240,6 +240,22 @@ to{transform:scale(1.07)}}
   .ss-social .soc-br-head,.ss-social .soc-aiw-head{flex-direction:column;align-items:flex-start}.ss-social .soc-br-c{text-align:left}}
 @media(max-width:720px){.ss-social .soc-ind{padding:14px 13px}.ss-social .soc-cc{position:static;display:inline-block;margin-bottom:8px}.ss-social .soc-ind h4{padding-right:0;font-size:14px}.ss-social .soc-arr{width:40px;height:40px}}
 @media(prefers-reduced-motion:reduce){.ss-social .soc-aitrack{scroll-behavior:auto}.ss-social .soc-ind{opacity:1;transform:none;transition:none}.ss-social .ph-kadr .soc-say::before,.ss-social .ph-kadr .soc-say::after{animation:none}}
+
+/* telefon: krótsza karuzela AI i Flouze */
+.ss-social .soc-more2{display:none}
+@media(max-width:720px){
+  .ss-social .soc-ai{padding:24px 20px;gap:22px}
+  .ss-social .soc-ai:not(.open)>div>p,.ss-social .soc-ai:not(.open) .soc-pipe,.ss-social .soc-ai:not(.open) .soc-kpi:nth-child(n+3){display:none}
+  .ss-social .soc-ai .soc-kpis{margin:16px 0 12px}
+  .ss-social .soc-more2{display:inline-flex;align-items:center;gap:6px;margin-bottom:4px;padding:8px 14px;border-radius:999px;border:1px solid #2a2a31;background:#0a0a0c;color:var(--o);font-family:'Space Grotesk';font-weight:600;font-size:13.5px;cursor:pointer}
+  .ss-social .soc-more2::after{content:'↓';transition:transform .25s}
+  .ss-social .soc-ai.open .soc-more2::after{transform:rotate(180deg)}
+  .ss-social .soc-ai.open .soc-pipe{margin-top:14px}
+  .ss-social .soc-ph{width:210px;height:373px;border-radius:30px;padding:8px}
+  .ss-social .soc-say{font-size:18px}
+  .ss-social .fz-s,.ss-social .fz-m{display:none}
+  .ss-social .soc-fz-grid{grid-template-areas:"p d" "p d" "w k"}
+}
 </style>
 
 <style id="socl-css">
@@ -607,7 +623,7 @@ to{transform:scale(1.07)}}
           <h3>Niezmyślone</h3>
           <p>Kanał, który robimy bez kamery i aktorów. Zmyślone historie o polskich raperach: scenariusz, lektor AI, automatyczny montaż z napisami i publikacja na TikToku, Instagramie i YouTube. Ten sam silnik możemy postawić dla Twojej marki.</p>
           <div class="soc-kpis"><div class="soc-kpi"><b>1,2 mln+</b><span>wyświetleń na TikToku</span></div><div class="soc-kpi"><b>+800 tys.</b><span>wyświetleń w&nbsp;ostatnie 2 tygodnie</span></div><div class="soc-kpi"><b>396 tys.</b><span>najlepszy film</span></div><div class="soc-kpi"><b>1 dziennie</b><span>nowy film, bez nagrań</span></div></div>
-          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Scenariusz</span><i>→</i><span style="--i:1">Lektor AI</span><i>→</i><span style="--i:2">Montaż z napisami</span><i>→</i><span style="--i:3">Publikacja</span></div>
+          <button type="button" class="soc-more2" aria-expanded="false">Więcej o&nbsp;kanale</button><div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Scenariusz</span><i>→</i><span style="--i:1">Lektor AI</span><i>→</i><span style="--i:2">Montaż z napisami</span><i>→</i><span style="--i:3">Publikacja</span></div>
         </div>
         <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in">
           <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><span>N</span></b>@niezmyslone</span><em>Historia zmyślona</em></div>
@@ -622,7 +638,7 @@ to{transform:scale(1.07)}}
           <h3>Polski Andrzej</h3>
           <p>Klipy Andrew Tate&apos;a i innych mówców motywacyjnych z polskim dubbingiem AI. Tłumaczenie, głos i montaż robi nasza linia produkcyjna, a my wybieramy fragmenty, które niosą zasięg.</p>
           <div class="soc-kpis"><div class="soc-kpi"><b>1,1 mln</b><span>wyświetleń na Instagramie w&nbsp;90 dni</span></div><div class="soc-kpi"><b>370 tys.</b><span>kont, do których dotarliśmy w&nbsp;90 dni</span></div><div class="soc-kpi"><b>PL</b><span>dubbing zamiast napisów</span></div><div class="soc-kpi"><b>AI</b><span>tłumaczenie, głos i&nbsp;montaż</span></div></div>
-          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Wybór klipu</span><i>→</i><span style="--i:1">Tłumaczenie</span><i>→</i><span style="--i:2">Dubbing AI</span><i>→</i><span style="--i:3">Montaż</span></div>
+          <button type="button" class="soc-more2" aria-expanded="false">Więcej o&nbsp;kanale</button><div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Wybór klipu</span><i>→</i><span style="--i:1">Tłumaczenie</span><i>→</i><span style="--i:2">Dubbing AI</span><i>→</i><span style="--i:3">Montaż</span></div>
         </div>
         <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in">
           <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><span>PA</span></b>@polskiandrzejtatowski</span><em>Dubbing PL</em></div>
@@ -637,7 +653,7 @@ to{transform:scale(1.07)}}
           <h3>Szpilka Records</h3>
           <p>Wytwórnia, która nie istnieje: prześmiewcze piosenki generowane przez AI, od tekstu po teledysk, z serią „Hymn miasta”. Automat sam składa rolki i publikuje je na czterech platformach.</p>
           <div class="soc-kpis"><div class="soc-kpi"><b>100% AI</b><span>muzyka, wokal i&nbsp;grafiki</span></div><div class="soc-kpi"><b>4 platformy</b><span>TikTok, YouTube, Facebook, Instagram</span></div><div class="soc-kpi"><b>Automat</b><span>montaż i&nbsp;publikacja bez ręcznej pracy</span></div><div class="soc-kpi"><b>Seria</b><span>„Hymn miasta” o polskich miastach</span></div></div>
-          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Tekst</span><i>→</i><span style="--i:1">Piosenka AI</span><i>→</i><span style="--i:2">Teledysk</span><i>→</i><span style="--i:3">Publikacja</span></div>
+          <button type="button" class="soc-more2" aria-expanded="false">Więcej o&nbsp;kanale</button><div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Tekst</span><i>→</i><span style="--i:1">Piosenka AI</span><i>→</i><span style="--i:2">Teledysk</span><i>→</i><span style="--i:3">Publikacja</span></div>
         </div>
         <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in" style="--bg:url(img/social/szpilka-kult.webp)">
           <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><span>SR</span></b>Szpilka Records</span><em>Muzyka AI</em></div>
@@ -652,7 +668,7 @@ to{transform:scale(1.07)}}
           <h3>Zmysłownik</h3>
           <p>Testy gadżetów beauty i self-care oraz obalanie mitów. Widza prowadzą dwa głosy AI, a filmy składamy w kodzie, więc kolejne odcinki powstają seryjnie.</p>
           <div class="soc-kpis"><div class="soc-kpi"><b>ok. 30</b><span>odcinków od startu 10.11.2026</span></div><div class="soc-kpi"><b>2 głosy AI</b><span>lektor i&nbsp;lektorka</span></div><div class="soc-kpi"><b>Kod</b><span>montaż, napisy i&nbsp;plansze automatycznie</span></div><div class="soc-kpi"><b>Od zera</b><span>marka, oprawa i&nbsp;kanał</span></div></div>
-          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Temat</span><i>→</i><span style="--i:1">Lektor AI</span><i>→</i><span style="--i:2">Montaż w kodzie</span><i>→</i><span style="--i:3">Publikacja</span></div>
+          <button type="button" class="soc-more2" aria-expanded="false">Więcej o&nbsp;kanale</button><div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Temat</span><i>→</i><span style="--i:1">Lektor AI</span><i>→</i><span style="--i:2">Montaż w kodzie</span><i>→</i><span style="--i:3">Publikacja</span></div>
         </div>
         <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in">
           <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><img src="img/social/ava-zmyslownik.webp" alt="" width="28" height="28" loading="lazy"></b>@zmyslownikk</span><em>Test gadżetu</em></div>
@@ -667,7 +683,7 @@ to{transform:scale(1.07)}}
           <h3>KADR</h3>
           <p>„Polski internet w kadrze”: najgłośniejsze historie z sieci w krótkich editach. Montaż składa nasz skrypt, a my wybieramy tematy i publikujemy na czterech platformach.</p>
           <div class="soc-kpis"><div class="soc-kpi"><b>12 tys.+</b><span>wyświetleń w&nbsp;pierwszym tygodniu</span></div><div class="soc-kpi"><b>7,3 tys.</b><span>na YouTube w&nbsp;7 dni</span></div><div class="soc-kpi"><b>Skrypt</b><span>montaż bez ręcznej pracy</span></div><div class="soc-kpi"><b>Od zera</b><span>logo, awatar i&nbsp;oprawa kanału</span></div></div>
-          <div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Temat</span><i>→</i><span style="--i:1">Skrypt montażu</span><i>→</i><span style="--i:2">Oprawa</span><i>→</i><span style="--i:3">Publikacja</span></div>
+          <button type="button" class="soc-more2" aria-expanded="false">Więcej o&nbsp;kanale</button><div class="soc-pipe" aria-label="Jak powstaje film"><span style="--i:0">Temat</span><i>→</i><span style="--i:1">Skrypt montażu</span><i>→</i><span style="--i:2">Oprawa</span><i>→</i><span style="--i:3">Publikacja</span></div>
         </div>
         <div class="soc-ph" aria-hidden="true"><div class="soc-ph-in">
           <div class="soc-ph-top"><span class="soc-ph-who"><b class="soc-ph-ava"><img src="img/social/ava-kadr.webp" alt="" width="28" height="28" loading="lazy"></b>@kadrinternetu</span><em>Polski internet</em></div>
@@ -759,6 +775,10 @@ to{transform:scale(1.07)}}
     new IntersectionObserver(function(es){vis=es[0].isIntersecting;},{threshold:.4}).observe(w);
     if(!RM&&window.matchMedia('(min-width: 1021px)').matches) timer=setInterval(function(){if(vis&&!hold&&!document.hidden)go(cur+1);},8000);
   })();
+  </script>
+
+  <script>
+  (function(){document.querySelectorAll('#socAi .soc-more2').forEach(function(b){b.addEventListener('click',function(){var a=b.closest('.soc-ai'),o=a.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.innerHTML=o?'Zwiń':'Więcej o&nbsp;kanale';});});})();
   </script>
 
   <!-- DEDYKOWANE APLIKACJE -->
